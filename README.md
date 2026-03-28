@@ -19,6 +19,6 @@ The dataset is designed for machine learning, recommender systems, churn predict
 Realistic synthetic streaming behavior
 Suitable for supervised and unsupervised learning
 📁 Files
-https://1drv.ms/x/c/e13aa2cccc0d16d0/IQAFy-BFytDKTLwVgVpQKv86ASEbu92HvpW9UY0oy_VYEtM?e=4Jmoy9
+https://1drv.ms/x/c/e13aa2cccc0d16d0/IQAFy-BFytDKTLwVgVpQKv86AbkvQfUeqiOy1Rz-IWhvnzk?e=nGw3H2
 
  
